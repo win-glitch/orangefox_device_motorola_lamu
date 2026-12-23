@@ -125,7 +125,7 @@ jobs:
           if [ "${{ inputs.MANIFEST_BRANCH }}" = "14.1" ]; then
             lunch "twrp_${{ inputs.DEVICE_NAME }}-ap2a-eng"
           else
-            lunch "twrp_${{ inputs.DEVICE_NAME }}-eng" || lunch "twrp_${{ inputs.DEVICE_NAME }}-ap2a-eng"
+            lunch fox_lamu-ap2a-eng || lunch "twrp_${{ inputs.DEVICE_NAME }}-ap2a-eng"
           fi
           mka adbd "${{ inputs.BUILD_TARGET }}image"
 
